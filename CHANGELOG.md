@@ -1,5 +1,57 @@
 # Changelog
 
+## [2.9.0](https://github.com/rolehippie/jsonnet/compare/v2.8.0...v2.9.0) (2026-12-07)
+
+* automated release update [skip ci] ([8376c88](https://github.com/rolehippie/jsonnet/commit/8376c8850043e07098fb4a57c1e3374748522cd1))
+* automated release update [skip ci] ([790f22e](https://github.com/rolehippie/jsonnet/commit/790f22ecec93a6c4af2fb50d7bf0c4d78b86b9ff))
+* automated release update [skip ci] ([21cf63a](https://github.com/rolehippie/jsonnet/commit/21cf63aeb5cf03ba923c70f30dfe229931b96c07))
+* automated release update [skip ci] ([fb067b9](https://github.com/rolehippie/jsonnet/commit/fb067b97f8c55e95548c3a0729a5e870d287e3e8))
+* automated release update [skip ci] ([749603b](https://github.com/rolehippie/jsonnet/commit/749603b298f89d0209e260c5f1ec00ff6c263513))
+* automated release update [skip ci] ([446003b](https://github.com/rolehippie/jsonnet/commit/446003bb359d76ed7e71d5c53387646580896726))
+* automated release update [skip ci] ([b05567d](https://github.com/rolehippie/jsonnet/commit/b05567d69dff6b31ee03f76cde9d11cadc895c16))
+* automated release update [skip ci] ([617e446](https://github.com/rolehippie/jsonnet/commit/617e4461f82643bd5facd303fdef2b7e535737ff))
+* automated release update [skip ci] ([1c8f809](https://github.com/rolehippie/jsonnet/commit/1c8f8095e4d9f053386eb39fb13db532f25033dc))
+* automated release update [skip ci] ([4e7b190](https://github.com/rolehippie/jsonnet/commit/4e7b190c82d1fd6497ab6624be82c188e6ae5332))
+* automated release update [skip ci] ([e29d5eb](https://github.com/rolehippie/jsonnet/commit/e29d5eb924cfe013568133eb834379380563d3b6))
+* automated release update [skip ci] ([4fb4eba](https://github.com/rolehippie/jsonnet/commit/4fb4ebae1026cbf77768f936fea7915d5562fcc2))
+
+### Features
+
+* extend arch detection list to all available values ([3fa4a15](https://github.com/rolehippie/jsonnet/commit/3fa4a1504736c697a3f8b6255f15449433e66329))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.21.4 ([#57](https://github.com/rolehippie/jsonnet/issues/57)) ([bd9959e](https://github.com/rolehippie/jsonnet/commit/bd9959eb3afa9565c43abc4f38cdacec9cb12513))
+* **mise:** update dependency pipx:ansible-core to v2.21.5 ([#65](https://github.com/rolehippie/jsonnet/issues/65)) ([84cd7f5](https://github.com/rolehippie/jsonnet/commit/84cd7f53cc84af4c329eac4c9c8933c65aabb675))
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#74](https://github.com/rolehippie/jsonnet/issues/74)) ([b31a9d5](https://github.com/rolehippie/jsonnet/commit/b31a9d5e0d64c5d6ff4dbb83d4f20bbbffa24a37))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#84](https://github.com/rolehippie/jsonnet/issues/84)) ([ec07811](https://github.com/rolehippie/jsonnet/commit/ec078110e294fef0120c86bbba3856290aa8cc5e))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.2 ([#59](https://github.com/rolehippie/jsonnet/issues/59)) ([b772d46](https://github.com/rolehippie/jsonnet/commit/b772d460db0a77e62b25afc296501b385dcc626e))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.3 ([#66](https://github.com/rolehippie/jsonnet/issues/66)) ([4c94dd1](https://github.com/rolehippie/jsonnet/commit/4c94dd1ef8af060bca634d60e6199e7a5750f5e9))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#78](https://github.com/rolehippie/jsonnet/issues/78)) ([6e4a194](https://github.com/rolehippie/jsonnet/commit/6e4a194c088111ee691fdfe23734335e4b7a316a))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#80](https://github.com/rolehippie/jsonnet/issues/80)) ([aa66ba8](https://github.com/rolehippie/jsonnet/commit/aa66ba87b1637b06e44047534e832261c4686a0b))
+* **mise:** update dependency pipx:ansible-lint to v26.10.0 ([#67](https://github.com/rolehippie/jsonnet/issues/67)) ([ba0ad49](https://github.com/rolehippie/jsonnet/commit/ba0ad497c4164ab83ce511e3208084368e529798))
+* **mise:** update dependency pipx:ansible-lint to v26.10.1 ([#69](https://github.com/rolehippie/jsonnet/issues/69)) ([26b4841](https://github.com/rolehippie/jsonnet/commit/26b4841e882edcc76d4618732e669965e206069e))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#76](https://github.com/rolehippie/jsonnet/issues/76)) ([29be4cf](https://github.com/rolehippie/jsonnet/commit/29be4cf320454e29a5227329c7fbc668fc28e742))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#81](https://github.com/rolehippie/jsonnet/issues/81)) ([a50a3f7](https://github.com/rolehippie/jsonnet/commit/a50a3f7a8fc9785a1a7c59948bba2fe329752598))
+* **mise:** update dependency pipx:ansible-lint to v26.9.0 ([#60](https://github.com/rolehippie/jsonnet/issues/60)) ([ea3aa83](https://github.com/rolehippie/jsonnet/commit/ea3aa8394d722c3a3e3479d0b678bf49e4e87011))
+* **mise:** update dependency pipx:molecule to v26.10.0 ([#68](https://github.com/rolehippie/jsonnet/issues/68)) ([4851531](https://github.com/rolehippie/jsonnet/commit/48515314a3df396708c6f736f435844870d6415e))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#77](https://github.com/rolehippie/jsonnet/issues/77)) ([1820c8a](https://github.com/rolehippie/jsonnet/commit/1820c8abce79fb5f95748d13bf2a16e449867b49))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#82](https://github.com/rolehippie/jsonnet/issues/82)) ([c2a6a10](https://github.com/rolehippie/jsonnet/commit/c2a6a1076c262230eacde872746cc249c692d525))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#86](https://github.com/rolehippie/jsonnet/issues/86)) ([396448c](https://github.com/rolehippie/jsonnet/commit/396448c66b7139263c08ea87bbd225fbee42fdfa))
+* **mise:** update dependency pipx:molecule to v26.9.0 ([#61](https://github.com/rolehippie/jsonnet/issues/61)) ([e53979e](https://github.com/rolehippie/jsonnet/commit/e53979e20106d36525599202f89aa9e40c8f72d6))
+* **mise:** update dependency prek to v0.5.10 ([#75](https://github.com/rolehippie/jsonnet/issues/75)) ([9df2b54](https://github.com/rolehippie/jsonnet/commit/9df2b54535186999b8956065f468a277e945dea5))
+* **mise:** update dependency prek to v0.5.11 ([#79](https://github.com/rolehippie/jsonnet/issues/79)) ([f607212](https://github.com/rolehippie/jsonnet/commit/f60721258154a04f6ff2fc3175fac1d7100267f5))
+* **mise:** update dependency prek to v0.5.12 ([#83](https://github.com/rolehippie/jsonnet/issues/83)) ([5055fd6](https://github.com/rolehippie/jsonnet/commit/5055fd695cbc1b2df5429c388b89baae6219fc43))
+* **mise:** update dependency prek to v0.5.3 ([#58](https://github.com/rolehippie/jsonnet/issues/58)) ([5851110](https://github.com/rolehippie/jsonnet/commit/5851110a3e98b6a3d27225731468a2bd2abe3f0b))
+* **mise:** update dependency prek to v0.5.4 ([#62](https://github.com/rolehippie/jsonnet/issues/62)) ([27febbc](https://github.com/rolehippie/jsonnet/commit/27febbcfc4a3a1ccf751d6fdf186113ef3e7e21e))
+* **mise:** update dependency prek to v0.5.5 ([#64](https://github.com/rolehippie/jsonnet/issues/64)) ([37d4013](https://github.com/rolehippie/jsonnet/commit/37d4013f3da8ce55dec55707a8173750d5f59d7a))
+* **mise:** update dependency prek to v0.5.6 ([#70](https://github.com/rolehippie/jsonnet/issues/70)) ([ba5997b](https://github.com/rolehippie/jsonnet/commit/ba5997bbde11201b93cac3b17945c3a07ab3243d))
+* **mise:** update dependency prek to v0.5.7 ([#71](https://github.com/rolehippie/jsonnet/issues/71)) ([12d432e](https://github.com/rolehippie/jsonnet/commit/12d432e021a64cfdcaba115079d181eafab7ef18))
+* **mise:** update dependency prek to v0.5.9 ([#73](https://github.com/rolehippie/jsonnet/issues/73)) ([f518517](https://github.com/rolehippie/jsonnet/commit/f5185171cdb3ca79597fc247ffaa3060218e70d5))
+* **mise:** update dependency prek to v0.6.0 ([#85](https://github.com/rolehippie/jsonnet/issues/85)) ([4c0fa13](https://github.com/rolehippie/jsonnet/commit/4c0fa136510c7f61570a65dc6333d57a2a3af783))
+* **mise:** update dependency prek to v0.6.1 ([#87](https://github.com/rolehippie/jsonnet/issues/87)) ([ce7bdfd](https://github.com/rolehippie/jsonnet/commit/ce7bdfdca94759ed59abcfbf6cd0aa80a9440c5d))
+* **mise:** update node.js to v26 ([#72](https://github.com/rolehippie/jsonnet/issues/72)) ([4244130](https://github.com/rolehippie/jsonnet/commit/424413059eac352b52fcaddd34ccc20c209cc798))
+
 ## [2.8.0](https://github.com/rolehippie/jsonnet/compare/v2.7.1...v2.8.0) (2026-09-07)
 
 ### Features
