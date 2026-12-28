@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.9.1](https://github.com/rolehippie/jsonnet/compare/v2.9.0...v2.9.1) (2026-12-28)
+
+* automated readme update [skip ci] ([489ca29](https://github.com/rolehippie/jsonnet/commit/489ca292f09113e52ed7d34657a9cb3442abe079))
+* automated release update [skip ci] ([436b8e7](https://github.com/rolehippie/jsonnet/commit/436b8e7e25e0357774215a3bc5a473283d72716c))
+* automated release update [skip ci] ([c30f5b9](https://github.com/rolehippie/jsonnet/commit/c30f5b9708333ec9fa797ee8e89d2b24bdcbda14))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.6.2 ([#88](https://github.com/rolehippie/jsonnet/issues/88)) ([d6e7573](https://github.com/rolehippie/jsonnet/commit/d6e7573150cdcd843aaea2341720135e91e482dd))
+* **patch:** update dependency jsonnet-bundler/jsonnet-bundler to v0.6.1 ([#89](https://github.com/rolehippie/jsonnet/issues/89)) ([63020b3](https://github.com/rolehippie/jsonnet/commit/63020b3f949ddea5d36c091cebc415b89ec29a26))
+
 ## [2.9.0](https://github.com/rolehippie/jsonnet/compare/v2.8.0...v2.9.0) (2026-12-07)
 
 * automated release update [skip ci] ([8376c88](https://github.com/rolehippie/jsonnet/commit/8376c8850043e07098fb4a57c1e3374748522cd1))
